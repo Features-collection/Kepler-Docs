@@ -1,5 +1,5 @@
 # Kepler: product notes for the docs-authoring skill
-
+SKILL.md
 This folder is **local to this docs repo**. The shared skill files (SKILL.md,
 references/, scripts/) are owned by GK-WP-HC-Design and replaced on every
 distribution; `product/` never is. Edit it here.
