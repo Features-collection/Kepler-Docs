@@ -1,4 +1,6 @@
-# ADE-Docs
+<div class="footer">
+  <small>© 2026 Gift Finder • <a href="/LICENSE">MIT License</a></small>
+</div># ADE-Docs
 
 ## Screenshot markers
 
