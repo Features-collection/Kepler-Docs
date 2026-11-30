@@ -1,4 +1,14 @@
-{
+{gift-finder-deno/
+├── main.ts              # Deno server + API
+├── data.ts              # 22 gifts database
+├── shops.geojson        # Kepler.gl shop locations
+├── deno.json            # Deno tasks + config
+├── LICENSE              # MIT License
+├── README.md
+└── frontend/
+    ├── index.html       # UI + Body
+    ├── style.css        # Styling
+    └── app.js           # Frontend logicmain.ts
   "_comment": "Product config of the gkhc-docs-authoring skill for this help center. Local to the docs repo (product/ is never overwritten by skillsync). Seeded by GK-WP-HC-Design skills/seed_products.py; check_pages.py and preview/ read it.",
   "key": "kepler",
   "name": "Kepler",
