@@ -1,4 +1,6 @@
-#!/usr/bin/env python3
+<div class="footer">
+  <small>© 2026 Gift Finder • <a href="/LICENSE">MIT License</a></small>
+</div>#!/usr/bin/env python3
 """Regenerate llms.txt, llms-full.txt and sitemap.xml from kepler/*.md.
 
 The llms files used to be hand-written, which is why they went stale. This
